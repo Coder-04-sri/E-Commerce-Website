@@ -1,0 +1,223 @@
+/* --- Navbar Styles --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #34495e;
+  color: white;
+  padding: 0.8em 1.5em;
+  flex-wrap: wrap;
+  position: fixed;
+  top: 0;
+   width: 100%;
+  z-index: 1000;
+ 
+
+}
+
+.navbar .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+ 
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  padding: 0;
+ margin-right: 100px;
+  
+}
+
+.navbar .nav-links li a {
+  text-decoration: none;
+  color: white;
+  padding: 0.3em 0.6em;
+  transition: background 0.3s ease;
+}
+
+.navbar .nav-links li a:hover {
+  background-color: #2c3e50;
+  border-radius: 4px;
+}
+
+.search-bar {
+  display: flex;
+  margin-right: 60px;
+  align-items: center;
+  gap: 0.3em;
+}
+
+.search-bar input {
+  padding: 0.3em 0.5em;
+  border-radius: 4px;
+  border: none;
+}
+
+.search-bar button {
+  padding: 0.3em 0.7em;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #1f8f4b;
+}
+.hero {
+  background: url('https://img.freepik.com/free-vector/hand-drawn-fashion-shop-pattern-background_23-2150849915.jpg') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  margin-top: 20px;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5em;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1em;
+}
+.btn {
+  background-color: #27ae60;
+  color: white;
+  padding: 0.7em 1.5em;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #1e8d4c;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1em;
+  gap: 120px;
+  margin-left: 160px;
+  row-gap: 20px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 1em;
+  width: 200px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.cart-section {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.cart-section h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 24px;
+  color: #444;
+}
+
+#cart-items {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+#cart-items li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+#cart-total {
+  font-weight: bold;
+  color: #2e8b57;
+}
+
+.cart-section button {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cart-section button:hover {
+  background-color: #246b45;
+}
+
+
+button {
+  padding: 0.5em 1em;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #219150;
+}
+
+@media (max-width: 500px) {
+  .cart-section {
+    margin: 10px;
+    padding: 15px;
+  }
+}
